@@ -6,3 +6,5 @@ I'm a SysAdmin/Network and DevOps/SRE practitioner, soon to hold a Bachelor's de
 The only word I'll say is **LET'S COOK** if you have a similar project to contribute to with me in my field :wink:
 
 <br clear="right"/>
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=fenitraaa&theme=0)](https://git-wrapped.com/profiles/fenitraaa)
